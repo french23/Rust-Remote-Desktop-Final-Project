@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #f6f6f6;
+    background-color: #2f2f2f;
+}
+
+.home-container {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+    transition: all 0.5s ease;
+}
+
+.logo.start {
+    height: 120px;
+    padding: 1.5em;
+    transition: 0.75s;
+    will-change: filter;
+}
+
+.logo.start:hover {
+    filter: drop-shadow(0 0 2em #00c853);
+}
+
+.title-text {
+    font-size: 2rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 1.5rem;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 50px;
+    padding: 0.25rem;
+    width: 400px;
+    height: 60px;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+}
+
+.input-text {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 1.2rem;
+    padding-left: 1rem;
+}
+
+.input-text::placeholder {
+    color: lightgray;
+}
+
+.input-button {
+    background-color: white;
+    border: none;
+    color: black;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+    transform: translateX(-5%);
+    
+}
+
+.input-button:hover {
+    background-color: rgba(25, 149, 216, 0.8);
+    transform: scale(1.05);
+    transform: translateX(-5%);
+    
+}
+
+.bx {
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+.name-container {
+    display: flex;
+    justify-content: center;
+}
+
+.name-container-input {
+    width: 175px;
+    height: 50px;
+    text-align: center;
+    font-size: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    border-radius: 5px;
+    outline: none;
+}

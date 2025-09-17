@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "client/client_gui/src-tauri",
+    "server/hello-world",
+    "utils"
+]

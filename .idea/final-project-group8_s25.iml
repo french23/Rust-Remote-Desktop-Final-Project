@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="EMPTY_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/client/client_gui/src-tauri/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/client/client_ui/src-tauri/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/server/hello-world/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/utils/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/client/client_gui/src-tauri/target" />
+      <excludeFolder url="file://$MODULE_DIR$/client/client_ui/src-tauri/target" />
+      <excludeFolder url="file://$MODULE_DIR$/server/hello-world/target" />
+      <excludeFolder url="file://$MODULE_DIR$/client/target" />
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

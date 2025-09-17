@@ -1,0 +1,20 @@
+# server/hello-world/Cargo.toml
+[package]
+name    = "hello-world"
+version = "0.1.0"
+edition = "2021"        # ← hard‑code instead of inheriting
+rust-version = "1.86"   # or whatever you've installed
+
+[dependencies]
+utils = { path = "../../utils" }
+actix-web  = "4"
+actix = "0.13"
+actix-web-actors = "4"
+env_logger = "0.11"
+log        = "0.4"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.140"
+dashmap = "5"         # for concurrent hashmap
+once_cell = "1.19"    # for static initialization
+actix-cors = "0.7"
+lazy_static = "1.5.0"

@@ -1,0 +1,17 @@
+{
+  "name": "rust-network-devcontainer",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": [
+    "--cap-add=NET_ADMIN",
+    "--privileged"
+  ],
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "Actix Web",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
